@@ -42,3 +42,6 @@ letter/
 CLAUDE.md
 CLAUDE.local.md
 TODO.md
+
+### macOS
+.DS_Store
